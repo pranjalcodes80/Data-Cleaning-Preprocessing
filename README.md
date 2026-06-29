@@ -71,8 +71,6 @@ python preprocessing.py
 
 ## 👨‍💻 Author
 
-Pranjal Girish Phad
+Made with Pranjal Phad
 
-College of Computer Science and Information Technology, Latur
 
-BVOC (PSSD) - Semester V
